@@ -68,7 +68,7 @@ FEATURES
 - Any reveal can be skipped after half a second and watched again later in the
   Upgrade Museum.
 - Plays with mouse and keyboard or a controller.
-- Three acts, with New Game+ after the credits.
+- Three acts.
 
 VIDEOS (web copies, 1080p; masters on request)
   Trailer        1:27  https://classactiongames.com/tertiary/media/video/tertiary-trailer.mp4
