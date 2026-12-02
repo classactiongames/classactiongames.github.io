@@ -5,7 +5,7 @@ Developer      Class Action Games
 Publisher      Class Action Games (self-published)
 Genre          Active comedy incremental
 Platforms      Windows (Steam); Steam Deck support planned
-Free demo      All of Act 1, on Steam (coming soon)
+Free demo      All of Act 1, in the browser on itch.io
 Release date   To be announced
 Price          To be announced
 Languages      English, Simplified Chinese (简体中文), Russian (Русский), Spanish
@@ -19,7 +19,7 @@ LINKS
   Website        https://classactiongames.com/tertiary/
   Press kit      https://classactiongames.com/tertiary/press/
   Steam          Store page coming soon
-  Free demo      Coming soon on Steam
+  Free demo      https://classactiongames.itch.io/tertiary
   Discord        https://discord.gg/4bkDfHh6E2
   Contact        classactiongames@gmail.com
 
@@ -34,7 +34,7 @@ SHORT DESCRIPTION
 An active comedy incremental about the NPC by the well. Every time the Hero
 walks past you earn Screen Time to spend on yourself and on the game you're
 stuck in, from a second line of dialogue and Legs (beta) to 16-bit color and a
-kazoo. The hero gets the story but you get... the upgrades?
+kazoo. Later a Travel Permit lets you follow him out of town.
 
 LONG DESCRIPTION
 You are Villager #3. You stand by the well in Mossbrook and say one line,
@@ -54,6 +54,10 @@ race Villager #2 to the Hero's errands. Gerald, Chicken #3, is the only one
 who has always noticed you, if you can catch him. The whole town has opinions
 about every purchase, since each one changes something you can see or hear.
 
+One upgrade, the Travel Permit, "lets one (1) NPC leave town". From then on
+Villager #3 follows the Hero's route, taking whatever small job puts him in
+the background of the next scene.
+
 FEATURES
 - Nearly every upgrade changes something you can see or hear, usually with a
   joke attached.
@@ -68,7 +72,7 @@ FEATURES
 - Any reveal can be skipped after half a second and watched again later in the
   Upgrade Museum.
 - Plays with mouse and keyboard or a controller.
-- Three acts.
+- There are three acts, and only the first one stays in Mossbrook.
 
 VIDEOS (web copies, 1080p; masters on request)
   Trailer        1:27  https://classactiongames.com/tertiary/media/video/tertiary-trailer.mp4
