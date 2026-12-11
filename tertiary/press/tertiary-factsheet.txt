@@ -18,7 +18,7 @@ Music          Original chiptune soundtrack with no licensed tracks, so it's
 LINKS
   Website        https://classactiongames.com/tertiary/
   Press kit      https://classactiongames.com/tertiary/press/
-  Steam          Store page coming soon
+  Steam          https://store.steampowered.com/app/5764070/?utm_source=website
   Free demo      https://classactiongames.itch.io/tertiary
   Discord        https://discord.gg/4bkDfHh6E2
   Contact        classactiongames@gmail.com
